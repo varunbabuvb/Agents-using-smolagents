@@ -1,0 +1,9 @@
+# Python environment
+venv/
+__pycache__/
+
+# Secrets and environment variables
+.env
+
+# Jupyter/Colab artifacts
+.ipynb_checkpoints/
